@@ -1,0 +1,32 @@
+* --> it is applied for full document
+       margin=0, padding=0 starts project with this for clean slate then give font-family
+
+mainbox --> need to set a photo to background so use background: url(myphoto.jpg)
+            viewport height makes pic to fill the window , to set correctly use background-size: cover , in main there is button one, two, checkbox, side bar menu
+
+            in button one--> color, font-size for size, font-wight for bold, position: absolute (because it has parent box(main)), left , line-height: sets height between 2 lines 
+
+            sidebar_menu--> position: fixed, left:0px (to view on screen in topic x and y), height: 100vh (for complete bar), width:300px (to increase width), bgcolor:rbga, box-shadow: rbga, transition: 
+
+            in sidebar_menu .logo--> position, width: 100%, line-height, box-shadow, 
+
+            in sidebar_menu .logo a --> position, left, color (to visible), text-decoration: none (to remove underline), font-size, font-weight,
+
+            in button two--> color(diff), font-size and line-height same, position, left,  
+
+            in sidebar_menu .menu--> color, position, width (to ocupy 100%), top, 
+
+            in menu list--> margin-top (for dist between every list), padding (10,20 from top and bottom , right and left), 
+
+            .sidebar_menu .menu i,a-->color, text-decor, font-size, 
+
+            .sidebar_menu .menu i--> padding-right (makes distance right words),
+
+            .sidebar_menu .social_media-->position, left, bottom
+
+            .sidebar_menu .social_media i--> opacity makes white somewt light, padding, 
+
+            #check--> (id)-->display:none makes checkbox hide, 
+
+            .menu li:hover--> hover makes selection of items with help of box-shadow, 
+
